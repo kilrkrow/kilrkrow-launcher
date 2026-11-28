@@ -95,3 +95,7 @@ dotnet test tests/KilrkrowLauncher.Tests/KilrkrowLauncher.Tests.csproj
 7. MSI/admin tools show UAC; the launcher stays unelevated.
 
 If the manifest is missing (Pages not enabled yet) the status line falls back to the API; 403/429 then surfaces a wait message.
+
+## License
+
+MIT license with the Commons Clause condition: you may use, modify and share it, but not sell it or a service built on it. See [LICENSE](LICENSE). Copyright (c) 2026 kilrkrow.
